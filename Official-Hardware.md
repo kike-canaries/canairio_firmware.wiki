@@ -10,8 +10,8 @@ The main development works with a PM2.5 particle sensor [Honeywell HPMA115S0](ht
 #### where to buy
 
 * [Digikey](http://bit.ly/2ComcAu)
-* [Aliexpress](http://bit.ly/2pZPxYh) (**!untested!**)
 * [Mouser](http://bit.ly/2NhF5cn)
+* [Aliexpress](http://bit.ly/2pZPxYh) (**!untested!**)
 
 ## Main board:
 
