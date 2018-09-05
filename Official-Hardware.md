@@ -1,16 +1,21 @@
 
+# Official Hardware
+
 Official sensor part list for build esp32-hpma115s0 sensor
 
 ## Pollution sensor
 
-[Honeywell HPMA115S0](http://bit.ly/2ComcAu)
+The main development works with a PM2.5 particle sensor [Honeywell HPMA115S0](http://bit.ly/2ComcAu). For now it is the sensor supported, in a near future maybe other PM2.5 sensors
 
-### Alternative sellers:
+#### where to buy
 
+* [Digikey](http://bit.ly/2ComcAu)
 * [Aliexpress](http://bit.ly/2pZPxYh) (**!untested!**)
 * [Mouser](http://bit.ly/2NhF5cn)
 
 ## Main board:
+
+The actual development support only ESP32 boards, but we recommend the next configuration:
 
 * [ESP32 Mini KIT](http://bit.ly/2NLwtHK)
 * [Battery module for ESP32 Mini KIT](http://bit.ly/2JSADuR)
