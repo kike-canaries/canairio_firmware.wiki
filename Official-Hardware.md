@@ -1,6 +1,4 @@
 
-# Official Hardware
-
 Official sensor part list for build esp32-hpma115s0 sensor
 
 ## Pollution sensor
