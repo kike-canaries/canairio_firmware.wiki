@@ -1,5 +1,5 @@
 
-Official sensor part list for build esp32-hpma115s0 sensor
+Official sensor part list for build esp32-hpma115s0 sensor, also you can see **full guide** on [Hackster.io](https://www.hackster.io/MetaKernel/canairio-citizen-network-for-air-quality-monitoring-bbf647)
 
 ## Pollution sensor
 
