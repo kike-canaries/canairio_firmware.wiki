@@ -2,8 +2,6 @@
 
 With this guide, you will be able to build a device to measure air quality by using a Honeywell HPMA115SO sensor, which measures PM 2.5 and PM 10 particles and then if you want, publish it to CanAirio cloud or a personal server.
 
-[CanAir.io](http://canair.io/) is a citizen science project with mobile and fixed sensors for measuring air quality (PM 2.5) using low-cost sensors and [smartphones](https://github.com/kike-canaries/android-hpma115s0). 
-
 # Materials Needed
 
 ## Hardware parts
