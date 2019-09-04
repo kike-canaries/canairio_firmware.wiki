@@ -78,6 +78,7 @@ Always keep in mind that OLED display is very delicate, and can easyly get broke
 
 ### Box
 
+With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you canmake a 2d lasercut box.  
 If you wish to fix the display into the box you can use `hot gun glue`
 
 # Upload Firmware
