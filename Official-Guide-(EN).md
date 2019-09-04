@@ -38,7 +38,8 @@ With this guide, you will be able to build a device to measure air quality by us
 | Solder wire  | 0.7mm or similar |
 | Hot Gun Glue | |
 | Side cutter  | |
-|||
+| Pc |Linux, Windows or Mac are supported|
+| Android device | with Bluetooth 4 or above |
 
 # Guide
 
@@ -58,14 +59,47 @@ According to the video these are the main steps to follow:
 - [ ] Step 6: Battery connector adjustment
 - [ ] Step 7: Testing connections
 - [ ] Step 8: Introducing electronic parts into the box
-- [ ] Step 9: Upload firmware
+- [ ] Step 9: [Upload firmware](#markdown-header-upload-firmware)
 - [ ] Step 10: Using CanAirIO app
 
-## Considerations
+## Steps Considerations
 
-1. Always keep in mind that OLED display is very delicate, and can easyly get broken
-2. General connection diagram:  
+### Display Handling
+
+Always keep in mind that OLED display is very delicate, and can easyly get broken
+
+### General connection diagram:  
 
 <a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" align="center" width="512" ></a>
 
-3. If you wish to fix the display into the box you can use `hot gun glue`
+### Box
+
+If you wish to fix the display into the box you can use `hot gun glue`
+
+# Upload Firmware
+
+### Linux and MacOSx
+
+You can download the last firmware version in [releases](https://github.com/kike-canaries/esp32-hpma115s0/releases) section. Download the last release from `assets` section in releases and please uncompress zip file, connect your device and execute the next command for your model board (D1Mini, WemosOLED, Heltec) like this:
+
+``` bash
+unzip canairio_rev414_20190829.zip
+cd canairio_installer
+./install.sh canairio_d1mini_rev414_20190829.bin
+
+```
+
+**Note**: you need python2 or python3 with pyserial in your system.  
+**Tip**: if you want clear all preferences and flash variables, please execute before:
+
+``` bash
+esptool.py --port /dev/ttyUSB0 erase_flash
+```
+
+### Windows
+
+Please read procedure on our [HacksterIO Guide](https://www.hackster.io/114723/canairio-red-ciudadana-para-monitoreo-de-calidad-del-aire-96f79a#toc-firmware-y-software-3) for details for load firmware via oficial **Espressif Download Tool**
+
+### [Optional] Compiling and installing
+
+You can rebuild complete firmware flavors for different boards like is described in the source code [documentation section](https://github.com/kike-canaries/esp32-hpma115s0#optional-compiling-and-installing).
