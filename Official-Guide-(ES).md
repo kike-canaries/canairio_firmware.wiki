@@ -50,8 +50,8 @@ Con esta guía podrás construir un dispositivo para medir la calidad del aire, 
 Please watch the next video to get a general idea of how to build your device:
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Q0qj1P34uQ4
-" target="_blank"><img src="http://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg" 
-alt="CanAirIO v2 video guide" width="240" height="180" border="10" /></a>
+"target="_blank"><img src="http://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg" 
+alt="CanAirIO v2 video guide" width="512" border="10" /></a>
 
 ## General Steps 
 
