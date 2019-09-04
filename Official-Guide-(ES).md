@@ -6,7 +6,7 @@ Con esta guía podrás construir un dispositivo para medir la calidad del aire, 
 
 # Materials Needed
 
-<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" align="center" width="1024" ></a>
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" align="center" width="1024" ></a>
 
 
 ## Hardware parts
@@ -48,6 +48,8 @@ Con esta guía podrás construir un dispositivo para medir la calidad del aire, 
 ## Overview Video
 
 Please watch the next video to get a general idea of how to build your device:
+
+[![CanAirIO v2 video guide](https://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg)](https://www.youtube.com/watch?v=Q0qj1P34uQ4)
 
 ## General Steps 
 
@@ -105,3 +107,4 @@ Please read procedure on our [HacksterIO Guide](https://www.hackster.io/114723/c
 ### [Optional] Compiling and installing
 
 You can rebuild complete firmware flavors for different boards like is described in the source code [documentation section](https://github.com/kike-canaries/esp32-hpma115s0#optional-compiling-and-installing).
+

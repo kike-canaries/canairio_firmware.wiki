@@ -4,7 +4,7 @@ With this guide, you will be able to build a device to measure air quality by us
 
 # Materials Needed
 
-<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" align="center" width="1024" ></a>
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" align="center" width="1024" ></a>
 
 
 ## Hardware parts
@@ -46,6 +46,8 @@ With this guide, you will be able to build a device to measure air quality by us
 ## Overview Video
 
 Please watch the next video to get a general idea of how to build your device:
+
+[![CanAirIO v2 video guide](https://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg)](https://www.youtube.com/watch?v=Q0qj1P34uQ4)
 
 ## General Steps 
 
