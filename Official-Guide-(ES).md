@@ -63,7 +63,7 @@ According to the video these are the main steps to follow:
 - [ ] Step 6: Battery connector adjustment
 - [ ] Step 7: Testing connections
 - [ ] Step 8: Introducing electronic parts into the box
-- [ ] Step 9: [Upload firmware](#markdown-header-upload-firmware)
+- [ ] Step 9: [Upload firmware](#upload-firmware)
 - [ ] Step 10: Using CanAirIO app
 
 ## Steps Considerations
