@@ -4,7 +4,7 @@ With this guide, you will be able to build a device to measure air quality by us
 
 # Materials Needed
 
-<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" align="center" width="1024" ></a>
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" align="center" width="960" ></a>
 
 
 ## Hardware parts
@@ -32,12 +32,12 @@ With this guide, you will be able to build a device to measure air quality by us
 
 ## Tools
 
-| Tools      |      Details |
-|------------|--------------|
+| Tools          |      Details |
+|----------------|--------------|
 | Soldering iron | ~25w or similar |
 | Solder wire  | 0.7mm or similar |
-| Hot Gun Glue | |
-| Side cutter  | |
+| Hot Gun Glue | or UHU glue |
+| Side cutter  | for electronic tasks or similar |
 | Pc |Linux, Windows or Mac are supported|
 | Android device | with Bluetooth 4 or above |
 
@@ -45,9 +45,9 @@ With this guide, you will be able to build a device to measure air quality by us
 
 ## Overview Video
 
-Please watch the next video to get a general idea of how to build your device:
+Please watch the next [video](http://www.youtube.com/watch?feature=player_embedded&v=Q0qj1P34uQ4) to get a general idea of how to build your device:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=Q0qj1P34uQ4" target="_blank"><img src="http://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg" alt="CanAirIO v2 video guide" width="512" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Q0qj1P34uQ4" target="_blank"><img src="http://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg" alt="CanAirIO v2 video guide" width="384" border="10" /></a>
 
 ### General Steps 
 
@@ -76,8 +76,12 @@ Always keep in mind that OLED display is very delicate, and can easyly get broke
 
 ### Box
 
-With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you can make a 2d lasercut box.  
+With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you can make a lasercut box.  
+
+
 If you wish to fix the display into the box you can use `hot gun glue`
+
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/box_oled_board_fix00.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/box_oled_board_fix00.jpg" align="right" width="384" ></a>
 
 # Upload Firmware
 
