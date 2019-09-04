@@ -12,9 +12,8 @@
 [CanAirIO guide [English]](https://github.com/kike-canaries/esp32-hpma115s0/wiki/Official-Guide-(EN))  
 [CanAirIO guide [Spanish]](https://github.com/kike-canaries/esp32-hpma115s0/wiki/Official-Guide-(ES))
 
----
 
-## CanAirIO Device v1 (Deprecated)
+## CanAirIO Device v1
 
-**Deprecated** [guide [EN]](https://www.hackster.io/canairio-guide-team/canairio-citizen-network-for-air-quality-monitoring-bbf647)  
-**Deprecated** [guide [ES]](https://www.hackster.io/114723/canairio-red-ciudadana-para-monitoreo-de-calidad-del-aire-96f79)
+**DEPRECATED** [CanAirIO guide [EN]](https://www.hackster.io/canairio-guide-team/canairio-citizen-network-for-air-quality-monitoring-bbf647)  
+**DEPRECATED** [CanAirIO guide [ES]](https://www.hackster.io/114723/canairio-red-ciudadana-para-monitoreo-de-calidad-del-aire-96f79a)
