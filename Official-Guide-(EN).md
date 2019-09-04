@@ -4,6 +4,9 @@ With this guide, you will be able to build a device to measure air quality by us
 
 # Materials Needed
 
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" align="center" width="1024" ></a>
+
+
 ## Hardware parts
 
 | Description  | Store link |
