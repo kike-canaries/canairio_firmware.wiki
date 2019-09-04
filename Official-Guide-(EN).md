@@ -47,7 +47,9 @@ With this guide, you will be able to build a device to measure air quality by us
 
 Please watch the next video to get a general idea of how to build your device:
 
-[![CanAirIO v2 video guide](https://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg)](https://www.youtube.com/watch?v=Q0qj1P34uQ4)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Q0qj1P34uQ4
+" target="_blank"><img src="http://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg" 
+alt="CanAirIO v2 video guide" width="240" height="180" border="10" /></a>
 
 ## General Steps 
 
@@ -76,7 +78,7 @@ Always keep in mind that OLED display is very delicate, and can easyly get broke
 
 ### Box
 
-With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you canmake a 2d lasercut box.  
+With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you can make a 2d lasercut box.  
 If you wish to fix the display into the box you can use `hot gun glue`
 
 # Upload Firmware
