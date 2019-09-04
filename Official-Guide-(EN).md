@@ -74,14 +74,14 @@ Always keep in mind that OLED display is very delicate, and can easyly get broke
 
 <a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" align="center" width="512" ></a>
 
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/box_oled_board_fix00.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/box_oled_board_fix00.jpg" align="right" width="256" ></a>
+
 ### Box
 
 With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you can make a lasercut box.  
 
 
 If you wish to fix the display into the box you can use `hot gun glue`
-
-<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/box_oled_board_fix00.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/box_oled_board_fix00.jpg" align="right" width="384" ></a>
 
 # Upload Firmware
 
