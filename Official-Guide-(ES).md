@@ -129,3 +129,26 @@ For record tracks on your device (Sdcard) or publish it to the cloud (share), pl
 ### Recording track and share
 
 <a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" width="640" ></a>
+
+## Static Station Mode
+
+Also, you can connect your CanAirIO device to the WiFi and leave this like a static station. For this you need configure in `settings` section:
+
+- **Station Name**: for example: `PM25_Berlin_Pankow`
+- **Wifi Name and Password**: Your credentials for connecting to your Wifi network
+- **CanAirIO Cloud**: Your credentials for [CanAirIO API](https://github.com/kike-canaries/esp32-hpma115s0#optional-setup-wifi-canairio-api-or-influxdb)
+
+Some optional fields:
+
+- InfluxDb Cloud fields: Your personal instance of InfluxDB server
+- Current Location: The current position of your static station
+
+## Tools
+
+- Reboot device: Only for restart your CanAirIO device
+- Factory Reset: For set all settings to default on your CanAirIO device
+
+# Feedback
+
+Please let us know about your questions on our [contact form](http://canair.io/#three) or on our [Telegram chat](https://t.me/canairio)
+
