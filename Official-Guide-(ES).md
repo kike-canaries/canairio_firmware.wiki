@@ -130,7 +130,7 @@ For record tracks on your device (Sdcard) or publish it to the cloud (share), pl
 
 <a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" width="640" ></a>
 
-<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_settings_tools.png" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_settings_tools.png" align="right" width="380" ></a>
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_settings_tools.png" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_settings_tools.png" align="right" width="300" ></a>
 
 ## Static Station Mode
 
