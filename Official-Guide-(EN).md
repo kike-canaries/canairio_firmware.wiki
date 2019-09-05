@@ -72,16 +72,15 @@ Always keep in mind that OLED display is very delicate, and can easyly get broke
 
 ### General connection diagram:  
 
-<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" align="center" width="512" ></a>
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" width="640" ></a>
 
-<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/box_oled_board_fix00.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/box_oled_board_fix00.jpg" align="right" width="220" ></a>
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/box_oled_board_fix00.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/box_oled_board_fix00.jpg" align="right" width="200" ></a>
 
 ### Box
 
-With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you can make a lasercut box.  
+With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you can make a lasercut box. Also in the same [directory](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/) we have a `svg` file for put multiple boxes at the same print file.
 
-
-If you wish to fix the display into the box you can use `hot gun glue`
+For make a box you only need assemble it. If you wish to fix the display into the box you can use `hot gun glue`.
 
 # Upload Firmware
 
@@ -110,5 +109,26 @@ Please read procedure on our [HacksterIO Guide](https://www.hackster.io/114723/c
 ### [Optional] Compiling and installing
 
 You can rebuild complete firmware flavors for different boards like is described in the source code [documentation section](https://github.com/kike-canaries/esp32-hpma115s0#optional-compiling-and-installing).
+
+# Using CanAirIO app
+
+For now you need any Android device with Bluetooth 4 or above. You can download the CanAirIO app from [GooglePlay](https://play.google.com/store/apps/details?id=hpsaturn.pollutionreporter).
+
+You have two configuration options of your CanAirIO device from the app:
+
+## Mobile Station Mode
+
+### Connection to device
+
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/device_connection.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/device_connection.jpg" width="640" ></a>
+
+### Recording track
+
+
+
+
+
+
+
 
 
