@@ -118,17 +118,12 @@ You have two configuration options of your CanAirIO device from the app:
 
 ## Mobile Station Mode
 
+For record tracks on your device (Sdcard) or publish it to the cloud (share), please follow the next steps:
+
 ### Connection to device
 
 <a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/device_connection.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/device_connection.jpg" width="640" ></a>
 
-### Recording track
+### Recording track and share
 
-
-
-
-
-
-
-
-
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" width="640" ></a>
