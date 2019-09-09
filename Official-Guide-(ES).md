@@ -6,7 +6,7 @@ Con esta guía podrás construir un dispositivo para medir la calidad del aire, 
 
 # Materials Needed
 
-<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage_v2.jpg" align="center" width="960" ></a>
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" align="center" width="960" ></a>
 
 
 ## Hardware parts
@@ -49,7 +49,7 @@ Con esta guía podrás construir un dispositivo para medir la calidad del aire, 
 
 Please watch the next [video](http://www.youtube.com/watch?feature=player_embedded&v=Q0qj1P34uQ4) to get a general idea of how to build your device:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=Q0qj1P34uQ4" target="_blank"><img src="http://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg" alt="CanAirIO v2 video guide" width="384" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Q0qj1P34uQ4" target="_blank"><img src="https://img.youtube.com/vi/Q0qj1P34uQ4/0.jpg" alt="CanAirIO v2 video guide" width="384" border="5" /></a>
 
 ### General Steps 
 
@@ -74,15 +74,25 @@ Always keep in mind that OLED display is very delicate, and can easyly get broke
 
 ### General connection diagram:  
 
-<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" width="640" ></a>
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/connections_v2.png" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/connections_v2.png" width="640" ></a>
 
-<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/box_oled_board_fix00.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/box_oled_board_fix00.jpg" align="right" width="200" ></a>
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/box_oled_board_fix00.jpg" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/box_oled_board_fix00.jpg" align="right" width="200" ></a>
+
 
 ### Box
+
+#### Laser cut wood box
 
 With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you can make a lasercut box. Also in the same [directory](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/) we have a `svg` file for put multiple boxes at the same print file.
 
 For make a box you only need assemble it. If you wish to fix the display into the box you can use `hot gun glue`.
+
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/3dprint" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/box/d1mini/3dprint/photo_box_collage.jpg" align="right" width="200" ></a>
+
+#### 3d printing box
+
+
+The current stat is `experimental` but you can test the last `3d printing box` development [here](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/3dprint)
 
 # Upload Firmware
 
@@ -124,17 +134,17 @@ For record tracks on your device (Sdcard) or publish it to the cloud (share), pl
 
 ### Connection to device
 
-<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/device_connection.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/device_connection.jpg" width="640" ></a>
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/device_connection.jpg" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/device_connection.jpg" width="640" ></a>
 
 ### Recording track and share
 
-<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" width="640" ></a>
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_track_record.jpg" width="640" ></a>
 
 ## Static Station Mode
 
 Also, you can connect your CanAirIO device to the WiFi and leave this like a static station. For this you need configure in `settings` section:
 
-<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_settings_tools.png" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_settings_tools.png" align="right" width="256" ></a>
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_settings_tools.png" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_settings_tools.png" align="right" width="256" ></a>
 
 - **Station Name**: for example: `PM25_Berlin_Pankow`
 - **Wifi Name and Password**: Your credentials for connecting to your Wifi network
@@ -153,4 +163,3 @@ Some optional fields:
 # Feedback
 
 Please let us know about your questions on our [contact form](http://canair.io/#three) or on our [Telegram chat](https://t.me/canairio)
-
