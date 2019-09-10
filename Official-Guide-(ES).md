@@ -9,6 +9,11 @@ Con esta guía podrás construir un dispositivo para medir la calidad del aire, 
 <a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" align="center" width="960" ></a>
 
 
+# Materials Needed
+
+<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" align="center" width="960" ></a>
+
+
 ## Hardware parts
 
 | Description  | Store link |
@@ -125,9 +130,9 @@ You can rebuild complete firmware flavors for different boards like is described
 
 # Using CanAirIO app
 
-For now you need any Android device with Bluetooth 4 or above. You can download the CanAirIO app from [GooglePlay](https://play.google.com/store/apps/details?id=hpsaturn.pollutionreporter).
+For now you need any Android device with Bluetooth 4 or above. You can download the CanAirIO app from [GooglePlay](https://play.google.com/store/apps/details?id=hpsaturn.pollutionreporter), keep in mind that it is in continuos development then please any feedback, report errors, or any thing please let us knowed it via our [contact form](http://canair.io/#three) or on our [Telegram chat](https://t.me/canairio)
 
-You have two configuration options of your CanAirIO device from the app:
+You have **two configuration options** of your CanAirIO device from the app:
 
 ## Mobile Station Mode
 
@@ -141,15 +146,19 @@ For record tracks on your device (Sdcard) or publish it to the cloud (share), pl
 
 <a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/app_track_record.jpg" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_track_record.jpg" width="640" ></a>
 
+**NOTE**: Also all recorded tracks will be saved in the `/sdcard/canairio/` directory on `json` format.
+
 ## Static Station Mode
 
-Also, you can connect your CanAirIO device to the WiFi and leave this like a static station. For this you need configure in `settings` section:
+<a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/influxdb00.jpg" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/influxdb00.jpg" width="640" ></a>
+
+Also, you can connect your CanAirIO device to the WiFi and leave this like a static station. For this you need configure it in `settings` section:
 
 <a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_settings_tools.png" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/app_settings_tools.png" align="right" width="256" ></a>
 
 - **Station Name**: for example: `PM25_Berlin_Pankow`
 - **Wifi Name and Password**: Your credentials for connecting to your Wifi network
-- **CanAirIO Cloud**: Your credentials for [CanAirIO API](https://github.com/kike-canaries/esp32-hpma115s0#optional-setup-wifi-canairio-api-or-influxdb)
+- **CanAirIO Cloud**: For configure the `CanAirIO API`, you can get a **username** and **password** doing registration in this [link](http://canairiofront.herokuapp.com/register) and view captures [here](http://gblabs.co:8888/sources/1/dashboards/1). For details please see the firmware documentation [CanAirIO API](https://github.com/kike-canaries/esp32-hpma115s0#optional-setup-wifi-canairio-api-or-influxdb) section.
 
 Some optional fields:
 
@@ -164,4 +173,5 @@ Some optional fields:
 # Feedback
 
 Please let us know about your questions on our [contact form](http://canair.io/#three) or on our [Telegram chat](https://t.me/canairio)
+
 
