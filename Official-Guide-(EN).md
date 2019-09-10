@@ -62,7 +62,7 @@ According to the video these are the main steps to follow:
 - [ ] Step 7: Testing connections
 - [ ] Step 8: Introducing electronic parts into the box
 - [ ] Step 9: [Upload firmware](#upload-firmware)
-- [ ] Step 10: Using CanAirIO app
+- [ ] Step 10: [Using CanAirIO app](#using-canairio-app)
 
 ## Steps Considerations
 
@@ -83,14 +83,15 @@ Always keep in mind that OLED display is very delicate, and can easyly get broke
 
 With this [file](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/d1_laser_closed_box_v2.pdf) you can make a lasercut box. Also in the same [directory](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/laser_d1mini_v2/) we have a `svg` file for put multiple boxes at the same print file.
 
-For make a box you only need assemble it. If you wish to fix the display into the box you can use `hot gun glue`.
+For do a box you only need assemble it. If you wish to fix the display into the box you can use `hot gun glue`.
 
 <a href="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/3dprint" target="_blank"><img src="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/box/d1mini/3dprint/photo_box_collage.jpg" align="right" width="200" ></a>
 
 #### 3d printing box
 
+The current state is `experimental` but you can test the last `3d printing box` development [here](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/3dprint). 
 
-The current stat is `experimental` but you can test the last `3d printing box` development [here](https://github.com/kike-canaries/esp32-hpma115s0/blob/master/box/d1mini/3dprint)
+---
 
 # Upload Firmware
 
@@ -161,3 +162,5 @@ Some optional fields:
 # Feedback
 
 Please let us know about your questions on our [contact form](http://canair.io/#three) or on our [Telegram chat](https://t.me/canairio)
+
+
