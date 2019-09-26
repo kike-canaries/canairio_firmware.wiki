@@ -167,6 +167,4 @@ Some optional fields:
 
 # Feedback
 
-Please let us know about your questions on our [contact form](http://canair.io/#three) or on our [Telegram chat](https://t.me/canairio)
-
-
+Please let us know about your questions on our [forum](https://foro.canair.io/), [contact](http://canair.io/#three) form or on our [Telegram](https://t.me/canairio) chat.
