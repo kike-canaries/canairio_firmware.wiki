@@ -16,7 +16,7 @@ Con esta guía podrás construir un dispositivo para medir la calidad del aire, 
 | ESP32 main board D1 mini v2    |[http://bit.ly/2wKBZnf](http://bit.ly/2wKBZnf) |
 | Honeywell Sensor HPMA 115S0XX        |[http://bit.ly/2wOtDLL](http://bit.ly/2wOtDLL) |
 | OLED Display Module D1 mini          |[http://bit.ly/2wFVo8W](http://bit.ly/2wFVo8W) |
-| DC-DC Power Supply Converter Booster |[http://bit.ly/2XsyEFr](http://bit.ly/2XsyEFr) |
+| DC-DC Power Supply Converter Booster |[http://bit.ly/2XsyEFr](http://bit.ly/37uc6Jy) |
 | Battery connector (PH 2.0mm 2pin leadwire)|[http://bit.ly/2HumSUZ](http://bit.ly/2HumSUZ)|
 | Lipo Battery 3.7 500mAh ** |[https://amzn.to/2FtzE5c](https://amzn.to/2FtzE5c)|
 |      |      |
