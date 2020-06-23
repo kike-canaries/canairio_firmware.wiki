@@ -1,0 +1,20 @@
+# Overview
+
+With this guide, you will be able to build a device to measure CanAirIO air quality sensor v2.1, which measures PM 1.0, 2.5 and PM 10 particles and then if you want, publish it to CanAirio cloud or a personal server using [CanAirIO App](https://play.google.com/store/apps/details?id=hpsaturn.pollutionreporter)
+
+# Stable version (2.1)
+
+<a href="images/materials.jpg" align="right" width="400" ></a>
+
+We have a complete guide in [HacksterIO](https://www.hackster.io/canairio/build-a-low-cost-air-quality-sensor-with-canairio-bbf647) in English and Spanish for now, please visit it for have a details in the construction of CanAirIO device.
+
+<a href="https://raw.githubusercontent.com/hpsaturn/CanAirIO/master/screenshots/collage00.jpg" align="center" width="290" ></a>
+
+# Development version
+
+Also we have a development version, for now only with 3DPrinter box. Please visit it [here](https://github.com/hpsaturn/CanAirIO).
+
+
+# Feedback
+
+Please let us know about your questions on our [forum](https://foro.canair.io/), [contact](http://canair.io/#three) form or on our [Telegram](https://t.me/canairio) chat.
