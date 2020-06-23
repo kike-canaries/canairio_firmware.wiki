@@ -4,11 +4,11 @@ With this guide, you will be able to build a device to measure CanAirIO air qual
 
 # Stable version (2.1)
 
-<a href="images/materials.jpg" align="right" width="400" ></a>
+<a href="https://www.hackster.io/canairio/build-a-low-cost-air-quality-sensor-with-canairio-bbf647" target="_blank"><img src="images/materials.jpg" align="right" width="400" ></a>
 
 We have a complete guide in [HacksterIO](https://www.hackster.io/canairio/build-a-low-cost-air-quality-sensor-with-canairio-bbf647) in English and Spanish for now, please visit it for have a details in the construction of CanAirIO device.
 
-<a href="https://raw.githubusercontent.com/hpsaturn/CanAirIO/master/screenshots/collage00.jpg" align="center" width="290" ></a>
+<a href="https://github.com/hpsaturn/CanAirIO" target="_blank"><img src="https://raw.githubusercontent.com/hpsaturn/CanAirIO/master/screenshots/collage00.jpg" align="center" width="290" ></a>
 
 # Development version
 
