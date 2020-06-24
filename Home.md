@@ -18,6 +18,6 @@
 
 In the last year we had many issues with Honeywell, we don't know why, but they changed something in the electronics and it is very unstable, with any noise from power source it change the measures, for this reason we changed the PM sensor. Please review the version 2.1.
 
-**DEPRECATED** [CanAirIO guide [English]](https://github.com/kike-canaries/esp32-hpma115s0/wiki/Official-Guide-(EN))  
-**DEPRECATED** [CanAirIO guide [Spanish]](https://github.com/kike-canaries/esp32-hpma115s0/wiki/Official-Guide-(ES))
+**DEPRECATED** [CanAirIO guide [English]](https://github.com/kike-canaries/esp32-hpma115s0/wiki/Old-Guide-(EN))  
+**DEPRECATED** [CanAirIO guide [Spanish]](https://github.com/kike-canaries/esp32-hpma115s0/wiki/Old-Guide-(ES))
 
