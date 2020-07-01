@@ -10,7 +10,8 @@
 ## CanAirIO Device v2.1
 
 [CanAirIO guide [English]](https://www.hackster.io/canairio-guide-team/canairio-citizen-network-for-air-quality-monitoring-bbf647)  
-[CanAirIO guide [Spanish]](https://www.hackster.io/114723/canairio-red-ciudadana-para-monitoreo-de-calidad-del-aire-96f79a)
+[CanAirIO guide [Spanish]](https://www.hackster.io/114723/canairio-red-ciudadana-para-monitoreo-de-calidad-del-aire-96f79a)  
+[CanAirIO 3DPrint box](https://github.com/hpsaturn/CanAirIO) (on testing)
 
 ## CanAirIO Device v2
 
