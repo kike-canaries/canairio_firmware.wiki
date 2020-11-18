@@ -7,6 +7,10 @@
 
 <a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage.jpg" align="right" width="312" ></a>
 
+## CanAirIO without soldering
+
+[HacksterIO guide](https://www.hackster.io/canairio/build-low-cost-air-quality-sensor-canairio-without-soldering-d87494)
+
 ## CanAirIO Device v2.1
 
 [CanAirIO guide [English]](https://www.hackster.io/canairio-guide-team/canairio-citizen-network-for-air-quality-monitoring-bbf647)  
