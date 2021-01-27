@@ -2,10 +2,7 @@
 
 <a href="https://www.hackster.io/canairio-guide-team/canairio-citizen-network-for-air-quality-monitoring-bbf647" target="_blank"><img src="images/collage.jpg" height="324" ></a>
 
-
 [CanAir.io](http://canair.io/) is a citizen science project with mobile and fixed sensors for measuring air quality (PM 2.5) using [low-cost sensors](https://github.com/kike-canaries/esp32-hpma115s0) and [smartphones](https://github.com/kike-canaries/android-hpma115s0). 
-
-<a href="https://raw.githubusercontent.com/kike-canaries/esp32-hpma115s0/master/images/collage_v2.jpg" target="_blank"><img src="https://github.com/kike-canaries/esp32-hpma115s0/blob/master/images/collage.jpg" align="right" width="312" ></a>
 
 ## CanAirIO without soldering
 
