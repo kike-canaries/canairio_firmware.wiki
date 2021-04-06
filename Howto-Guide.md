@@ -11,6 +11,9 @@ With this guide, you will be able to build a device to measure CanAirIO air qual
 
 We have a complete guide in [HacksterIO](https://www.hackster.io/canairio/build-a-low-cost-air-quality-sensor-with-canairio-bbf647) in English and Spanish for now, please visit it for have a details in the construction of CanAirIO device.
 
+# CanAirIO without soldering
+
+Build low cost air quality sensor CanAirIO without soldering ([HacksterIO guide ES/EN](https://www.hackster.io/canairio/build-low-cost-air-quality-sensor-canairio-without-soldering-d87494))
 
 # Development version
 
