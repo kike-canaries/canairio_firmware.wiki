@@ -15,6 +15,13 @@ We have a complete guide in [HacksterIO](https://www.hackster.io/canairio/build-
 
 Build low cost air quality sensor CanAirIO without soldering ([HacksterIO guide ES/EN](https://www.hackster.io/canairio/build-low-cost-air-quality-sensor-canairio-without-soldering-d87494))
 
+# Easy ESP32 CanAirIO Loader
+
+This [project](https://github.com/hpsaturn/esp32-canairio-loader#readme) will able to upload the latest version of CanAirIO firmware to any ESP32 board with automatically via a simple Arduino sketch.
+
+[![Youtube CanAirIO basic loader guide](http://img.youtube.com/vi/FjfGdnTk-rc/0.jpg)](http://www.youtube.com/watch?v=FjfGdnTk-rc "Youtube CanAirIO basic loader guide")
+
+
 # Development version
 
 Also we have a development version, for now only with 3DPrinter box. Please visit it [here](https://github.com/hpsaturn/CanAirIO).
