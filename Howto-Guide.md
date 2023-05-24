@@ -21,6 +21,16 @@ With this guide, you will be able to build a device to measure CanAirIO air qual
 
 We have a complete guide in [HacksterIO](https://www.hackster.io/canairio/build-a-low-cost-air-quality-sensor-with-canairio-bbf647) in English and Spanish for now, please visit it for have a details in the construction of CanAirIO device.
 
+# CanAirIO without soldering
+
+Build low cost air quality sensor CanAirIO without soldering ([HacksterIO guide ES/EN](https://www.hackster.io/canairio/build-low-cost-air-quality-sensor-canairio-without-soldering-d87494))
+
+# Easy ESP32 CanAirIO Loader
+
+This [project](https://github.com/hpsaturn/esp32-canairio-loader#readme) will able to upload the latest version of CanAirIO firmware to any ESP32 board with automatically via a simple Arduino sketch.
+
+[![Youtube CanAirIO basic loader guide](http://img.youtube.com/vi/FjfGdnTk-rc/0.jpg)](http://www.youtube.com/watch?v=FjfGdnTk-rc "Youtube CanAirIO basic loader guide")
+
 
 # Development version
 
