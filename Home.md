@@ -1,25 +1,33 @@
 # CanAirIO wiki
 
-<a href="https://www.hackster.io/canairio-guide-team/canairio-citizen-network-for-air-quality-monitoring-bbf647" target="_blank"><img src="images/collage.jpg" height="324" ></a>
+<a href="https://www.canair.io/docs" target="_blank"><img src="images/devices.jpg"></a>
 
-[CanAir.io](http://canair.io/) is a citizen science project with mobile and fixed sensors for measuring air quality (PM 2.5) using [low-cost sensors](https://github.com/kike-canaries/esp32-hpma115s0) and [smartphones](https://github.com/kike-canaries/android-hpma115s0). 
+**!! W A R N N I N G !!**
 
-## CanAirIO without soldering
+This wiki pages was moved to the official CanAirIO documentation portal, please visit it for the lastest guides and docs:
 
-[HacksterIO guide](https://www.hackster.io/canairio/build-low-cost-air-quality-sensor-canairio-without-soldering-d87494)
+<a href="https://www.canair.io/docs" target="_blank"><img src="images/canairio_docs.jpg"></a>
 
-## CanAirIO Device v2.1
+[http://canair.io/docs](http://canair.io/docs)
 
-[CanAirIO guide [English]](https://www.hackster.io/canairio-guide-team/canairio-citizen-network-for-air-quality-monitoring-bbf647)  
-[CanAirIO guide [Spanish]](https://www.hackster.io/114723/canairio-red-ciudadana-para-monitoreo-de-calidad-del-aire-96f79a)  
-[CanAirIO 3DPrint box](https://github.com/hpsaturn/CanAirIO) (on testing)
+# Useful links
 
-## CanAirIO Device v2
+[CanAirIO Firmware](https://github.com/kike-canaries/canairio_firmware#readme)  
+[Android App](https://github.com/kike-canaries/canairio_android#readme)  
+[Web Installer](https://canair.io/installer)  
 
-**WARNNING** 
+---
 
-In the last year we had many issues with Honeywell, we don't know why, but they changed something in the electronics and it is very unstable, with any noise from power source it change the measures, for this reason we changed the PM sensor. Please review the version 2.1.
+[CanAirIO Mobile tracks](https://mobile.canair.io/)  
+[Public Fixed Stations map](http://influxdb.canair.io:8000/)  
+[Daquina Fixed Stations map](http://daquina.io/canairio/)  
+[AQICN CanAirIO Stations](https://aqicn.org/station/germany/berlin/eugen-sch%C3%B6nhaar-stra%C3%9Fe/)  
 
-**DEPRECATED** [CanAirIO guide [English]](https://github.com/kike-canaries/esp32-hpma115s0/wiki/Old-Guide-(EN))  
-**DEPRECATED** [CanAirIO guide [Spanish]](https://github.com/kike-canaries/esp32-hpma115s0/wiki/Old-Guide-(ES))
+---
 
+[Telegram Support Group (EN/ES)](https://t.me/canairio)  
+[Twitter](https://twitter.com/canairq)  
+[Email contact](https://canair.io/index.html#three)  
+[Dontations and Contributions](https://github.com/kike-canaries/canairio_firmware#supporting-the-project)  
+
+---

@@ -1,3 +1,13 @@
+<a href="https://www.canair.io/docs" target="_blank"><img src="images/devices.jpg"></a>
+
+**!! W A R N N I N G !!**
+
+This wiki pages was moved to the official CanAirIO documentation portal, please visit it for the lastest guides and docs:
+
+<a href="https://www.canair.io/docs" target="_blank"><img src="images/canairio_docs.jpg"></a>
+
+[http://canair.io/docs](http://canair.io/docs)
+
 # Overview
 
 With this guide, you will be able to build a device to measure air quality by using a Honeywell HPMA115SO sensor, which measures PM 2.5 and PM 10 particles and then if you want, publish it to CanAirio cloud or a personal server using [CanAirIO App](https://play.google.com/store/apps/details?id=hpsaturn.pollutionreporter)

@@ -1,3 +1,13 @@
+<a href="https://www.canair.io/docs" target="_blank"><img src="images/devices.jpg"></a>
+
+**!! W A R N N I N G !!**
+
+This wiki pages was moved to the official CanAirIO documentation portal, please visit it for the lastest guides and docs:
+
+<a href="https://www.canair.io/docs" target="_blank"><img src="images/canairio_docs.jpg"></a>
+
+[http://canair.io/docs](http://canair.io/docs)
+
 # Using CanAirIO app
 
 For now you need any Android device with Bluetooth 4 or above. You can download the CanAirIO app from [GooglePlay](https://play.google.com/store/apps/details?id=hpsaturn.pollutionreporter), keep in mind that it is in continuos development then please any feedback, report errors, or any thing please let us knowed it via our [contact form](http://canair.io/#three) or on our [Telegram chat](https://t.me/canairio)

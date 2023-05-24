@@ -1,3 +1,13 @@
+<a href="https://www.canair.io/docs" target="_blank"><img src="images/devices.jpg"></a>
+
+**!! W A R N N I N G !!**
+
+This wiki pages was moved to the official CanAirIO documentation portal, please visit it for the lastest guides and docs:
+
+<a href="https://www.canair.io/docs" target="_blank"><img src="images/canairio_docs.jpg"></a>
+
+[http://canair.io/docs](http://canair.io/docs)
+
 # Overview
 
 CanAirIO es una red de monitoreo de calidad del aire y un proyecto de ciencia ciudadana con sensores móviles y fijos para medir la calidad del aire (PM 2.5) usando sensores de bajo costo y celulares.
